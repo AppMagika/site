@@ -1,0 +1,87 @@
+/* ==========================================================================
+   AppMagika Design System Tokens — "Modern Indie Magic"
+   Zero-build CSS Custom Properties
+   ========================================================================== */
+
+:root {
+  /* Superfici Dark Stratificate */
+  --bg-canvas: #090b12;
+  --bg-surface: #111624;
+  --bg-elevated: #181f33;
+  --bg-glass: rgba(9, 11, 18, 0.82);
+
+  /* Bordi */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Testo (contrasto WCAG AA+) */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Brand AppMagika */
+  --brand-cyan: #00d2ff;
+  --brand-indigo: #6366f1;
+
+  /* Accento attivo di default (Home / Brand) */
+  --accent: #00d2ff;
+  --accent-secondary: #6366f1;
+  --accent-contrast: #06131f;
+  --accent-soft: rgba(0, 210, 255, 0.12);
+  --accent-border: rgba(0, 210, 255, 0.34);
+  --accent-glow: rgba(0, 210, 255, 0.22);
+
+  /* Tipografia */
+  --font-display: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Scala Tipografica Fluida */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
+  --text-hero: clamp(2.125rem, 1.5rem + 2.8vw, 3.5rem);
+
+  /* Spaziature & Layout */
+  --container-max: 1120px;
+  --container-narrow: 760px;
+  --header-height: 72px;
+
+  /* Raggi */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  /* Ombre */
+  --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px -10px var(--accent-glow);
+
+  /* Transizioni */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+}
+
+/* Tema dedicato: SpheraDice */
+[data-theme="spheradice"] {
+  --accent: #00d2ff;
+  --accent-secondary: #8b5cf6;
+  --accent-contrast: #04131c;
+  --accent-soft: rgba(0, 210, 255, 0.13);
+  --accent-border: rgba(0, 210, 255, 0.36);
+  --accent-glow: rgba(0, 210, 255, 0.25);
+}
+
+/* Tema dedicato: Krunchi */
+[data-theme="krunchi"] {
+  --accent: #f59e0b;
+  --accent-secondary: #fbbf24;
+  --accent-contrast: #1b1002;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-border: rgba(245, 158, 11, 0.38);
+  --accent-glow: rgba(245, 158, 11, 0.24);
+}

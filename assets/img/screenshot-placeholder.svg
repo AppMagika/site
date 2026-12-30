@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" fill="none">
+  <defs>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="390" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111624"/>
+      <stop offset="55%" stop-color="#0D121F"/>
+      <stop offset="100%" stop-color="#090B12"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentStroke" x1="95" y1="250" x2="295" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="390" height="844" fill="url(#screenBg)"/>
+  <rect width="390" height="844" fill="url(#orbGlow)"/>
+
+  <!-- Top status bar wireframe -->
+  <rect x="34" y="54" width="52" height="10" rx="5" fill="#1E293B"/>
+  <rect x="296" y="54" width="60" height="10" rx="5" fill="#1E293B"/>
+
+  <!-- Header pills wireframe -->
+  <rect x="34" y="106" width="136" height="28" rx="14" fill="#181F33" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="338" cy="120" r="14" fill="#181F33" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Central magic preview focal ring -->
+  <circle cx="195" cy="340" r="112" fill="#111624" stroke="url(#accentStroke)" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="195" cy="340" r="80" fill="#181F33" stroke="rgba(255,255,255,0.1)"/>
+  <path d="M195 292L204.5 330.5L243 340L204.5 349.5L195 388L185.5 349.5L147 340L185.5 330.5L195 292Z" fill="#00D2FF" fill-opacity="0.85"/>
+  <circle cx="232" cy="302" r="4" fill="#6366F1"/>
+
+  <!-- Placeholder label card -->
+  <rect x="44" y="492" width="302" height="114" rx="20" fill="#181F33" stroke="rgba(255,255,255,0.1)"/>
+  <text x="195" y="538" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Anteprima schermata</text>
+  <text x="195" y="566" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Screenshot reale in arrivo</text>
+  <rect x="135" y="582" width="120" height="4" rx="2" fill="#00D2FF" fill-opacity="0.45"/>
+
+  <!-- Bottom action wireframe -->
+  <rect x="44" y="642" width="302" height="52" rx="16" fill="#00D2FF" fill-opacity="0.14" stroke="#00D2FF" stroke-opacity="0.35"/>
+  <rect x="125" y="663" width="140" height="10" rx="5" fill="#00D2FF" fill-opacity="0.5"/>
+
+  <!-- Bottom nav bar wireframe -->
+  <rect x="96" y="758" width="198" height="36" rx="18" fill="#181F33" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="145" cy="776" r="6" fill="#475569"/>
+  <circle cx="195" cy="776" r="6" fill="#00D2FF" fill-opacity="0.75"/>
+  <circle cx="245" cy="776" r="6" fill="#475569"/>
+</svg>
