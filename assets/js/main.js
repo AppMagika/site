@@ -42,7 +42,7 @@
 
   if (copyBtn && feedbackEl) {
     copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.getAttribute('data-copy-email') || 'magic.app.support@gmail.com';
+      const email = copyBtn.getAttribute('data-copy-email') || 'support@appmagika.it';
       try {
         await navigator.clipboard.writeText(email);
         feedbackEl.textContent = 'Indirizzo copiato negli appunti!';
