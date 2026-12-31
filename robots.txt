@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://appmagika.github.io/sitemap.xml
+Sitemap: https://appmagika.it/sitemap.xml
